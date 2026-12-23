@@ -104,7 +104,7 @@ This step ensured the datasets were logically aligned before advanced transforma
 - Column Chart: Total Sales by Category
 - Year Slicer (2014–2017)
 ### 📊 Return Rate Dashboard
-![Buy Now Superstore Dashboard 2](Buy%20Now%20Superstore%20Dashboard%202.png)
+![Buy now Superstore Dashboard 2](Buy%20now%20Superstore%20Dashboard%202.png)
 ### 🔴 Return Rate Dashboard
 #### Key Performance Indicators
 | KPI | Value |
