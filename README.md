@@ -1,6 +1,4 @@
 # Buy Now Superstore Sales Return Rate Analysis Power BI
-<img width="899" height="539" alt="Buy Now Superstore Dashboard 1" src="https://github.com/user-attachments/assets/f3dad800-f726-4dfe-a364-f0aadf9ef7fe" />
-<img width="835" height="492" alt="Buy now Superstore Dashboard 2" src="https://github.com/user-attachments/assets/c1e724b4-1726-4e91-b253-cd8a5ea0eaab" />
 
 ## Table of Contents
 - [Project Overview](#-project-overview)
@@ -89,7 +87,7 @@ This step ensured the datasets were logically aligned before advanced transforma
 
 ## 📊 Dashboards & Visualizations
 ### 📊 Sales Overview Dashboard
--  <a href="https://github.com/NuelzHeart/Buy-Now-Superstore-Sales-Return-Rate-Analysis-Power-BI-/blob/main/Buy%20Now%20Superstore%20Dashboard%201.png">View Dashboard</a>
+![Buy Now Superstore Dashboard 1](Buy%20Now%20Superstore%20Dashboard%201.png)
 ### 🟢 Sales Overview Dashboard
 #### Key Performance Indicators
 | KPI | Value |
@@ -106,7 +104,7 @@ This step ensured the datasets were logically aligned before advanced transforma
 - Column Chart: Total Sales by Category
 - Year Slicer (2014–2017)
 ### 📊 Return Rate Dashboard
--  <a href="https://github.com/NuelzHeart/Buy-Now-Superstore-Sales-Return-Rate-Analysis-Power-BI-/blob/main/Buy%20now%20Superstore%20Dashboard%202.png">View Dashboard</a>
+![Buy Now Superstore Dashboard 2](Buy%20Now%20Superstore%20Dashboard%202.png)
 ### 🔴 Return Rate Dashboard
 #### Key Performance Indicators
 | KPI | Value |
